@@ -1,4 +1,3 @@
-import React from 'react';
 import { Container, Nav, Navbar as BSNavbar } from 'react-bootstrap';
 
 function Navbar() {

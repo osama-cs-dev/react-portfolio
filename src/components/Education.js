@@ -16,13 +16,14 @@ Completed several projects and internships related to programming and system des
             </pre>
           </Col>
           <Col xs={12} md={5} className="text-center">
-            <Image 
-              src="/images/me.jpg" 
-              alt="Education" 
-              fluid 
-              rounded 
-              style={{ maxHeight: '300px', objectFit: 'cover' }}
-            />
+           <Image 
+  src={`${process.env.PUBLIC_URL}/images/me.jpg`} 
+  alt="Education" 
+  fluid 
+  rounded 
+  style={{ maxHeight: '300px', objectFit: 'cover' }}
+/>
+
           </Col>
         </Row>
       </Container>

@@ -1,4 +1,3 @@
-
 import { Container, Card, Row, Col, Button, Image } from 'react-bootstrap';
 
 function Projects() {
@@ -6,10 +5,10 @@ function Projects() {
     <section id="projects" className="py-5">
       <Container>
         <h2 className="text-center mb-4">Projects</h2>
-        <Row className="align-items-stretch justify-content-center">
+        <Row className="align-items-center justify-content-center">
           <Col xs={12} md={6} className="mb-3">
             <Card className="h-100">
-              <Card.Body>
+              <Card.Body className="d-flex flex-column">
                 <Card.Title>Electric Cars Info & Charging Stations</Card.Title>
                 <Card.Text>
                   A web application providing detailed specifications about electric cars and nearby charging stations to help users make informed decisions.
@@ -19,27 +18,29 @@ function Projects() {
                   <li>Find nearest charging stations with location details.</li>
                   <li>Compare different electric car models.</li>
                 </ul>
-                <Button 
-                  variant="primary" 
-                  href="https://github.com/osama-cs-dev/Electric_Car" 
-                  target="_blank" 
-                  rel="noopener noreferrer"
-                >
-                  View on GitHub
-                </Button>
+                <div className="mt-auto">
+                  <Button 
+                    variant="primary" 
+                    href="https://github.com/osama-cs-dev/Electric_Car" 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                  >
+                    View on GitHub
+                  </Button>
+                </div>
               </Card.Body>
             </Card>
           </Col>
 
-          <Col xs={12} md={5} className="mb-3 d-flex align-items-stretch">
+          <Col xs={12} md={6} className="mb-3 d-flex align-items-center justify-content-center">
             <Image
-              src="/images/project.png"
+              src={`${process.env.PUBLIC_URL}/images/project.png`}
               alt="Electric Cars Project Screenshot"
               fluid
               rounded
               style={{ 
+                maxHeight: '350px', 
                 width: '100%', 
-                height: '100%', 
                 objectFit: 'cover' 
               }}
             />

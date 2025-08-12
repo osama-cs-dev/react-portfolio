@@ -13,7 +13,7 @@ function Services() {
                 <Card.Title>Web Development</Card.Title>
                 <Card.Text>Building responsive and modern websites.</Card.Text>
                 <Image 
-                  src="/images/web-dev.jpg" 
+                  src={`${process.env.PUBLIC_URL}/images/web-dev.jpg`} 
                   alt="Web Development" 
                   fluid 
                   rounded 
@@ -30,7 +30,7 @@ function Services() {
                 <Card.Title>Backend Development</Card.Title>
                 <Card.Text>Creating secure and scalable APIs.</Card.Text>
                 <Image 
-                  src="/images/back-dev.jpg" 
+                  src={`${process.env.PUBLIC_URL}/images/back-dev.jpg`} 
                   alt="Backend Development" 
                   fluid 
                   rounded 
@@ -47,7 +47,7 @@ function Services() {
                 <Card.Title>UI/UX Design</Card.Title>
                 <Card.Text>Designing attractive and user-friendly interfaces.</Card.Text>
                 <Image 
-                  src="/images/UI-UX.jpg" 
+                  src={`${process.env.PUBLIC_URL}/images/UI-UX.jpg`} 
                   alt="UI/UX Design" 
                   fluid 
                   rounded 
